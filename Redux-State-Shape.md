@@ -1,4 +1,5 @@
 ### Pseudocode of Redux State Shape
+```js
 store = {
     session: {},
     ListAllRooms: {
@@ -47,7 +48,7 @@ store = {
      }    
    }
  }
-  
+ ```
          
       
  
