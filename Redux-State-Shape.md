@@ -2,17 +2,17 @@
 ```js
 store = {
     session: {},
-    ListAllRooms: {
-      Rooms: {
+    listAllRooms: {
+      rooms: {
         roomId: {
           city, state, country, name, price, numReviews, avgStarRating,
           images: [{},{}],
        }
      }
    },
-    SingleRoom: {
+    findRoom: {
       city, state, country, latitude, longitude, name, description, price, numReviews, avgStarRating,
-      images: [],
+      images: [{}, {}],
       reviews: [{},{}],
       reservations: [{},{}],
       user as owner: {
@@ -21,7 +21,7 @@ store = {
       }
     }
   },
-    UserListings: {
+    userListings: {
       rooms: {
         address, city, state, country, latitude, longitude, name, description, price, numReviews, avgStarRating,
         previewImage: {
@@ -32,7 +32,7 @@ store = {
         reservations: [{},{}],
     }
   },
-    UserReservations: {
+    userReservations: {
       reservations: {
         startDate, endDate,
         room: {
