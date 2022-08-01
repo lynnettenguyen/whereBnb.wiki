@@ -30,13 +30,15 @@ WhereBnb provides lodging and vacation rentals around the world, wherever you wa
 ![Host](https://user-images.githubusercontent.com/98368183/182081916-edf00c58-defe-4653-a02e-deceb21b5faa.png)
 
 ### Steps to Run Locally
-- Clone the repository
-- Run ```npm install``` and then ```npm start``` in both the backend and frontend folders
-- Add enviornment variables:
+- Clone the repository: ```git clone git@github.com:lynnettenguyen/whereBnb.git```
+- Install and run npm dependencies in the frontend and backend: ```npm install``` and then ```npm start```
+- Add environment variables:
 ```
 PORT=8000
 DB_FILE=db/dev.db
 JWT_SECRET=INSERT-PASSWORD-HERE
 JWT_EXPIRES_IN=604800
 ```
-- Run ```npx dotenv sequelize db:migrate``` and ```npx dotenv sequelzie db:seed:all``` to populate database
+- Setup database in the backend: ```npx dotenv sequelize db:migrate``` and ```npx dotenv sequelzie db:seed:all```
+- Navigate to [localhost:3000](http://localhost:3000/)
+
