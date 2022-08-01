@@ -17,7 +17,7 @@
 - Users can view their listings and edit their listing using a single form page.
 ![Edit](https://user-images.githubusercontent.com/98368183/182084774-e10f4d73-c160-4ba8-ae3c-5a337259c478.png)
 
-- Users and also delete their listing. This will trigger a cascade to delete any associated reservations.
+- Users can also delete their listing. This will trigger a cascade to delete any associated reservations.
 ![Delete res](https://user-images.githubusercontent.com/98368183/182086260-16559b14-29d2-480d-8372-2856d795424f.png)
 
 - Users can create reservations on listings they do not own. The requested dates are verified in the backend to ensure they do not conflict with existing bookings and fall within a valid date range. Hosts of listings are prohibited from booking their own listings.
