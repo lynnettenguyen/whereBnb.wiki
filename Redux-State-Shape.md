@@ -1,7 +1,9 @@
 ### Pseudocode of Redux State Shape
 ```js
 store = {
-    session: {},
+    session: {
+      id, firstName, lastName, email
+   },
     listAllRooms: {
       rooms: {
         roomId: {
