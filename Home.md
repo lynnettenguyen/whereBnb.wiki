@@ -1,2 +1,2 @@
-## Welcome to the airBnb_project wiki!
+## Welcome to the whereBnb wiki!
 
