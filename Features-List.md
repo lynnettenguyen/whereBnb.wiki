@@ -35,9 +35,10 @@
 
 ![Edit Res](https://user-images.githubusercontent.com/98368183/182086082-76760cfe-16b3-49d3-863a-0fdb8ef5d87c.png)
 
-- Users can search by destination and results will render on google maps.
+- Users can search by destination, dates, and number of guests. Results will render an interactive display on google maps.
 
-![](https://user-images.githubusercontent.com/98368183/192946903-0674e427-9ae8-4d8d-bcf9-47f78b65cd61.png)
+![](https://user-images.githubusercontent.com/98368183/193130932-0eacf09d-142d-4b75-94b4-731cc7e724e9.png)
+![](https://user-images.githubusercontent.com/98368183/192944830-6996557d-d9e3-4571-a434-f515d6dfd040.png)
 
 - Users can filter listings by property type.
 
