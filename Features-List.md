@@ -42,3 +42,7 @@
 - Users can filter listings by property type.
 
 ![](https://user-images.githubusercontent.com/98368183/192947009-999a48a3-8dea-4333-9393-8b3fee70cbfe.png)
+
+- Users can create, edit, and delete reviews
+
+![](https://user-images.githubusercontent.com/98368183/192950154-b64365ea-6fba-402c-9f3c-ba82890356bc.png)
