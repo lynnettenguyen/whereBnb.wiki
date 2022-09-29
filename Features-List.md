@@ -10,6 +10,7 @@
 - Users can logout and will be redirected to landing page if the page requires authentication. 
 
 - Users can create listings, which involves a multi-page form with data validations.
+
 ![H1](https://user-images.githubusercontent.com/98368183/192946491-f79341b5-eb9b-44ea-8bab-1719dc2034c1.png)
 ![](https://user-images.githubusercontent.com/98368183/192946415-c8c51128-fccc-4e49-9c1d-8a4fd3b7d091.png)
 ![](https://user-images.githubusercontent.com/98368183/192946441-c16869f9-d080-4b5d-8535-a8aab32cdc6b.png)
@@ -19,19 +20,25 @@
 ![H4](https://user-images.githubusercontent.com/98368183/182085098-fc92b285-edef-414f-8283-e467a94a848d.png)
 
 - Users can view their listings and edit their listing using a single form page.
+
 ![](https://user-images.githubusercontent.com/98368183/192946698-ae548c2b-40f0-4124-8ba5-61bd14dbbdb1.png)
 
 - Users can also delete their listing. This will trigger a cascade to delete any associated reservations.
+
 ![Delete res](https://user-images.githubusercontent.com/98368183/182086260-16559b14-29d2-480d-8372-2856d795424f.png)
 
 - Users can create reservations on listings they do not own. The requested dates are verified in the backend to ensure they do not conflict with existing bookings and fall within a valid date range. Hosts of listings are prohibited from booking their own listings.
+
 ![Reserve](https://user-images.githubusercontent.com/98368183/182085997-f67e46db-f1de-45eb-bfa9-e80d622cd7dd.png)
 
 - Users can edit and cancel reservations. Past reservations cannot be modified.
+
 ![Edit Res](https://user-images.githubusercontent.com/98368183/182086082-76760cfe-16b3-49d3-863a-0fdb8ef5d87c.png)
 
-- Users can search by destination and results will render on google maps
+- Users can search by destination and results will render on google maps.
+
 ![](https://user-images.githubusercontent.com/98368183/192946903-0674e427-9ae8-4d8d-bcf9-47f78b65cd61.png)
 
-- Users can filter listings by property type
+- Users can filter listings by property type.
+
 ![](https://user-images.githubusercontent.com/98368183/192947009-999a48a3-8dea-4333-9393-8b3fee70cbfe.png)
