@@ -34,6 +34,7 @@
 - Users can edit and cancel reservations. Past reservations cannot be modified.
 
 ![Edit Res](https://user-images.githubusercontent.com/98368183/182086082-76760cfe-16b3-49d3-863a-0fdb8ef5d87c.png)
+![](https://user-images.githubusercontent.com/98368183/194404318-536f2859-a3ac-4499-bbf3-4ac01ef0a743.png)
 
 - Users can search by destination, dates, and number of guests. Results will render an interactive display on google maps.
 
