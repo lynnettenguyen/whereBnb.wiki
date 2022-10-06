@@ -30,7 +30,7 @@ WhereBnb provides lodging and vacation rentals around the world, wherever you wa
 ![](https://user-images.githubusercontent.com/98368183/192944939-321eb0d4-d84b-4670-9c46-7c48fda7a0da.png)
 ![](https://user-images.githubusercontent.com/98368183/192944946-a5702bd7-3464-4a0c-a795-c8d8bb05d506.png)
 
-## Trips - Change Upcoming Trips and View Past Reservations
+## Trips
 ![](https://user-images.githubusercontent.com/98368183/194404318-536f2859-a3ac-4499-bbf3-4ac01ef0a743.png)
 
 ## Manage Listings
