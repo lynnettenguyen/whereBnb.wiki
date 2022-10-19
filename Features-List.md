@@ -1,11 +1,11 @@
 ### MVP
 - New users can sign up for an account with first name, last name, email, and password. Sign up form includes data validation to check if email is unique and is password matches.
 
-![Signup](https://user-images.githubusercontent.com/98368183/192946092-75ce70fc-b715-4901-9680-03e9e812620a.png)
+![](https://user-images.githubusercontent.com/98368183/196592977-99772f8a-9f6d-4ca2-87d2-a7479ecad942.png)
 
 - Returning users can login with valid credentials. Login form includes data validation to check email and password match database records.
 
-![Login](https://user-images.githubusercontent.com/98368183/192946084-8098a702-d240-468d-96ef-6e78db8bfa07.png)
+![Login](https://user-images.githubusercontent.com/98368183/196593031-accdd6f2-3acc-4728-8491-f5ef5a40148a.png)
 
 - Users can logout and will be redirected to landing page if the page requires authentication. 
 
@@ -27,13 +27,12 @@
 
 ![Delete res](https://user-images.githubusercontent.com/98368183/182086260-16559b14-29d2-480d-8372-2856d795424f.png)
 
-- Users can create reservations on listings they do not own. The requested dates are verified in the backend to ensure they do not conflict with existing bookings and fall within a valid date range. Hosts of listings are prohibited from booking their own listings.
+- Users can create reservations and view already reserved dates. Hosts of listings are prohibited from booking their own listings.
 
-![Reserve](https://user-images.githubusercontent.com/98368183/182085997-f67e46db-f1de-45eb-bfa9-e80d622cd7dd.png)
+![Reserve](https://user-images.githubusercontent.com/98368183/196592862-518f542b-c296-4a0b-a17a-a8dbfc04749a.png)
 
 - Users can edit and cancel reservations. Past reservations cannot be modified.
 
-![Edit Res](https://user-images.githubusercontent.com/98368183/182086082-76760cfe-16b3-49d3-863a-0fdb8ef5d87c.png)
 ![](https://user-images.githubusercontent.com/98368183/194404318-536f2859-a3ac-4499-bbf3-4ac01ef0a743.png)
 
 - Users can search by destination, dates, and number of guests. Results will render an interactive display on google maps.
